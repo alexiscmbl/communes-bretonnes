@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1000.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ManipulateGareControler">
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Pane layoutX="19.0" layoutY="128.0" prefHeight="497.0" prefWidth="340.0" style="-fx-background-color: grey; -fx-background-radius: 20;" />
+            <Pane layoutX="388.0" layoutY="24.0" prefHeight="639.0" prefWidth="1077.0" style="-fx-background-color: E3E1E1; -fx-background-radius: 20;">
+               <children>
+                  <TableView fx:id="gare_table" editable="true" layoutX="24.0" layoutY="15.0" prefHeight="594.0" prefWidth="1029.0" style="-fx-background-radius: 20;" stylesheets="@../css/tableau.css">
+                    <columns>
+                      <TableColumn fx:id="codeGare_col" editable="false" prefWidth="205.3333740234375" text="Code Gare" />
+                      <TableColumn fx:id="nomGare_col" onEditCommit="#handleCommitNom" prefWidth="304.3333740234375" text="Nom Gare" />
+                        <TableColumn fx:id="estFret_col" prefWidth="151.333251953125" text="estFret" />
+                        <TableColumn fx:id="estVoyageur_col" prefWidth="162.0" text="estVoyageur" />
+                        <TableColumn fx:id="action_col" editable="false" prefWidth="194.0" text="Actions" />
+                    </columns>
+                  </TableView>
+               </children>
+            </Pane>
+            <Button fx:id="addButton" layoutX="114.0" layoutY="543.0" mnemonicParsing="false" onAction="#handleAddButton" prefHeight="50.0" prefWidth="145.0" style="-fx-background-color: #1d8348;" stylesheets="@../css/button.css" text="Ajouter">
+               <font>
+                  <Font size="23.0" />
+               </font>
+            </Button>
+            <TextField fx:id="nom_field" layoutX="60.0" layoutY="300.0" prefHeight="42.0" prefWidth="253.0" promptText="Nom de la gare">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <Label layoutX="60.0" layoutY="150.0" text="Ajouter une gare" textFill="WHITE">
+               <font>
+                  <Font size="30.0" />
+               </font>
+            </Label>
+            <TextField fx:id="code_field" layoutX="62.0" layoutY="220.0" prefHeight="42.0" prefWidth="253.0" promptText="Code de la gare">
+               <font>
+                  <Font size="18.0" />
+               </font>
+            </TextField>
+            <CheckBox fx:id="estFret_check" graphicTextGap="5.0" layoutX="62.0" layoutY="400.0" mnemonicParsing="false">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </CheckBox>
+            <CheckBox fx:id="estVoyageur_check" graphicTextGap="5.0" layoutX="62.0" layoutY="480.0" mnemonicParsing="false">
+               <font>
+                  <Font size="11.0" />
+               </font>
+            </CheckBox>
+            <Label layoutX="100.0" layoutY="390.0" text="estFret" textFill="WHITE">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+            <Label layoutX="100.0" layoutY="470.0" text="estVoyageur" textFill="WHITE">
+               <font>
+                  <Font size="28.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </center>
+   <top>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="mainPageButton" layoutX="225.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleMainPageButton" prefHeight="53.0" prefWidth="381.0" style="-fx-background-color: CA6D6D CA6D6D; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Retour sur la page principale">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <ImageView fitHeight="149.0" fitWidth="165.0" layoutX="40.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/logo.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="returnManipulateCommuneButton" layoutX="639.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleManipulateCommuneButton" prefHeight="53.0" prefWidth="344.0" style="-fx-background-color: A9D6E5; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Tableau des communes">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <Line endX="847.666748046875" endY="4.800010681152344" layoutX="190.0" layoutY="120.0" startX="20.0" startY="4.8" />
+            <Label layoutX="1050.0" layoutY="30.0" prefHeight="177.0" prefWidth="517.0" text="Manipuler les gares">
+               <font>
+                  <Font name="Garuda" size="40.0" />
+               </font>
+            </Label>
+            <Button fx:id="returnManipulateVoisinsButton" layoutX="1025.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleReturnManipulateVoisinsButton" prefHeight="53.0" prefWidth="268.0" style="-fx-background-color: A9D6E5; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Tableau des voisins">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <Pane layoutX="181.0" layoutY="141.0" prefHeight="58.0" prefWidth="389.0" style="-fx-background-color: black; -fx-background-radius: 20;">
+               <children>
+                  <Label fx:id="nomVille_label" layoutX="30.0" layoutY="14.0" text="Label" textFill="WHITE">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+               </children>
+            </Pane>
+         </children>
+      </AnchorPane>
+   </top>
+</BorderPane>

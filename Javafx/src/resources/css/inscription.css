@@ -1,0 +1,30 @@
+.root {
+    -fx-padding: 20px;
+    -fx-alignment: center;
+}
+
+.label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-padding: 10px;
+}
+
+.text-field, .password-field {
+    -fx-pref-width: 300px;
+    -fx-pref-height: 40px;
+    -fx-padding: 4px;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #AAAAAA;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 5, 0, 0, 0);
+}
+
+.button {
+    -fx-text-fill: white;
+    -fx-pref-width: 300px;
+    -fx-pref-height: 40px;
+    -fx-background-radius: 20px;
+    -fx-padding: 10px;
+}

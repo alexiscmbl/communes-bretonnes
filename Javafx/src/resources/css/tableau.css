@@ -1,0 +1,58 @@
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #c0c0c0;
+    -fx-border-width: 1px;
+    -fx-padding: 5px;
+    -fx-border-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: linear-gradient(#f2f2f2, #e6e6e6);
+    -fx-background-radius: 10px 10px 0 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.1), 10, 0, 0, 0);
+    -fx-border-color: transparent transparent #d3d3d3 transparent;
+    -fx-border-width: 2px;
+}
+
+.table-view .column-header .label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+    -fx-background-radius: 10px 10px 0 0;
+}
+
+.table-view .table-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent #d3d3d3 transparent transparent;
+    -fx-padding: 10px;
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+}
+
+.table-view .table-row-cell {
+    -fx-background-color: white;
+}
+
+.table-view .table-row-cell:filled:selected, .table-view .table-row-cell:filled:selected .table-cell {
+    -fx-background-color: #b0c4de;
+    -fx-text-fill: white;
+    -fx-border-color: #87cefa;
+}
+
+.table-view .table-row-cell:empty {
+    -fx-background-color: #f4f4f4;
+}
+
+.table-view .table-row-cell:hover {
+    -fx-background-color: #f5f5f5;
+}
+
+/* Effet de survol pour les cellules, changeant le fond et les bordures */
+.table-view .table-row-cell:hover .table-cell {
+    -fx-background-color: #eeeeee;
+    -fx-border-color: #d3d3d3;
+}

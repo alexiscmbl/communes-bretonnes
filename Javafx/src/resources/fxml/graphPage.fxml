@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.AmbientLight?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1000.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.GraphControler">
+   <top>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="mainPageButton" layoutX="225.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleMainPageButton" prefHeight="53.0" prefWidth="381.0" style="-fx-background-color: CA6D6D CA6D6D; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Retour sur la page principale" textFill="WHITE">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <Button fx:id="visualizePageButton" layoutX="624.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleVisualizePageButton" prefHeight="53.0" prefWidth="418.0" style="-fx-background-color: A9D6E5; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Retour à la page de visualisation" textFill="WHITE">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <AmbientLight color="CHARTREUSE" layoutX="126.0" layoutY="80.0" lightOn="true" />
+            <ImageView fitHeight="149.0" fitWidth="165.0" layoutX="40.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/logo.png" />
+               </image>
+            </ImageView>
+            <Line endX="980.0" endY="4.800010681152344" layoutX="200.0" layoutY="120.0" startX="20.0" startY="4.8" />
+            <Label graphicTextGap="15.0" layoutX="1197.0" layoutY="63.0" prefHeight="123.0" prefWidth="278.0" text="Graphes">
+               <font>
+                  <Font name="Garuda" size="40.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </top>
+   <left>
+      <AnchorPane prefHeight="800.0" prefWidth="1460.0" BorderPane.alignment="CENTER">
+         <children>
+            <AnchorPane layoutX="432.0" layoutY="5.0" prefHeight="770.0" prefWidth="987.0" style="-fx-background-radius: 20; -fx-background-color: E3E1E1;">
+               <children>
+                  <AnchorPane layoutX="41.0" layoutY="36.0" prefHeight="701.0" prefWidth="911.0" style="-fx-background-color: white; -fx-background-radius: 10;">
+                     <children>
+                        <ImageView fx:id="imageGraphe" fitHeight="648.0" fitWidth="882.0" layoutX="25.0" layoutY="23.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../images/grapheExcentricite.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </AnchorPane>
+               </children>
+            </AnchorPane>
+            <AnchorPane layoutX="50.0" layoutY="22.0" prefHeight="360.0" prefWidth="365.0" style="-fx-background-color: grey; -fx-background-radius: 20;">
+               <children>
+                  <AnchorPane layoutX="23.0" layoutY="80.0" prefHeight="247.0" prefWidth="323.0" style="-fx-background-color: white; -fx-background-radius: 20;">
+                     <children>
+                        <RadioButton fx:id="buttonExcentricite" contentDisplay="CENTER" layoutX="7.0" layoutY="14.0" mnemonicParsing="false" onAction="#handleRadioButtonExcentricite" prefHeight="67.0" prefWidth="296.0" selected="true" text="Graphe Excentricite &#10;(Communes)">
+                           <font>
+                              <Font size="20.0" />
+                           </font></RadioButton>
+                        <RadioButton fx:id="buttonGare" layoutX="8.0" layoutY="190.0" mnemonicParsing="false" onAction="#handleRadioButtonGare" prefHeight="18.0" prefWidth="190.0" text="Graphe Gare">
+                           <font>
+                              <Font size="20.0" />
+                           </font></RadioButton>
+                        <RadioButton fx:id="buttonExcentriciteDegres" layoutX="10.0" layoutY="102.0" mnemonicParsing="false" onAction="#handleRadioButtonExcentriciteDegres" prefHeight="50.0" prefWidth="267.0" text="Graphe Excentricite +&#10;Degres">
+                           <font>
+                              <Font size="20.0" />
+                           </font></RadioButton>
+                     </children>
+                  </AnchorPane>
+                  <Label layoutX="17.0" layoutY="14.0" prefHeight="41.0" prefWidth="238.0" text="Choix du Graphe" textFill="WHITE">
+                     <font>
+                        <Font size="26.0" />
+                     </font>
+                  </Label>
+                  <Line endX="136.6666717529297" endY="-10.0" layoutX="68.0" layoutY="65.0" startX="-50.0" startY="-10.0" stroke="WHITE" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </left>
+</BorderPane>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1000.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ManipulateAnneeControler">
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Pane layoutX="50.0" layoutY="310.0" prefHeight="359.0" prefWidth="381.0" style="-fx-background-color: grey; -fx-background-radius: 20;">
+               <children>
+                  <Label layoutX="37.0" layoutY="32.0" text="Rajouter une année" textFill="WHITE">
+                     <font>
+                        <Font size="30.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="anneeField" alignment="CENTER" layoutX="94.0" layoutY="114.0" prefHeight="38.0" prefWidth="190.0" promptText="Année">
+                     <font>
+                        <Font size="21.0" />
+                     </font>
+                  </TextField>
+                  <TextField fx:id="inflationField" alignment="CENTER" layoutX="94.0" layoutY="194.0" prefHeight="38.0" prefWidth="190.0" promptText="Taux d'inflation">
+                     <font>
+                        <Font size="21.0" />
+                     </font>
+                  </TextField>
+                  <Button fx:id="addButton" layoutX="120.0" layoutY="280.0" mnemonicParsing="false" onAction="#handleAddButton" prefHeight="52.0" prefWidth="136.0" style="-fx-background-color: #1d8348;" stylesheets="@../css/button.css" text="Ajouter">
+                     <font>
+                        <Font size="22.0" />
+                     </font>
+                  </Button>
+                  <Line endX="253.33334350585938" layoutX="74.0" layoutY="80.0" startX="-34.666664123535156" stroke="WHITE" />
+               </children>
+            </Pane>
+            <Pane layoutX="482.0" layoutY="-1.0" prefHeight="696.0" prefWidth="788.0" style="-fx-background-color: E3E1E1; -fx-background-radius: 20;">
+               <children>
+                  <TableView fx:id="annee_table" editable="true" layoutX="34.0" layoutY="23.0" prefHeight="645.0" prefWidth="727.0" style="-fx-background-radius: 20;" stylesheets="@../css/tableau.css">
+                     <columns>
+                        <TableColumn fx:id="annee_col" editable="false" prefWidth="214.0" text="Année" />
+                        <TableColumn fx:id="inflation_col" onEditCommit="#handleCommitInflation" prefWidth="303.0" text="Taux d'inflation" />
+                        <TableColumn fx:id="action_col" editable="false" prefWidth="206.0" text="Action" />
+                     </columns>
+                  </TableView>
+               </children>
+            </Pane>
+         </children>
+      </AnchorPane>
+   </center>
+   <top>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="mainPageButton" layoutX="225.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleMainPageButton" prefHeight="53.0" prefWidth="381.0" style="-fx-background-color: CA6D6D; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Retour sur la page principale">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+            <ImageView fitHeight="149.0" fitWidth="165.0" layoutX="40.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../images/logo.png" />
+               </image>
+            </ImageView>
+            <Line endX="745.0" endY="4.8076171875" layoutX="190.0" layoutY="120.0" startX="20.666671752929688" startY="4.8076171875" />
+            <Label layoutX="975.0" layoutY="31.0" prefHeight="177.0" prefWidth="517.0" text="Manipuler les données">
+               <font>
+                  <Font name="Garuda" size="40.0" />
+               </font>
+            </Label>
+            <Button fx:id="depButton" layoutX="650.0" layoutY="35.0" mnemonicParsing="false" onAction="#handleDepButton" prefHeight="53.0" prefWidth="317.0" style="-fx-background-color: A9D6E5; -fx-background-radius: 20;" stylesheets="@../css/button.css" text="Manipuler Departements">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+   </top>
+</BorderPane>

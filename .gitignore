@@ -1,0 +1,27 @@
+# Build / compilation
+Javafx/build/
+Javafx/out/
+*.class
+
+# JavaFX binaires (trop volumineux pour GitHub ; Docker utilise openjfx système)
+Javafx/lib/javafx/
+
+# IDE (on garde .vscode/settings.json pour Java/JavaFX)
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+*.sublime-*
+
+# Python (script gen_import_sql.py)
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

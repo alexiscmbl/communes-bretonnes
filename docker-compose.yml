@@ -1,0 +1,41 @@
+# Communes Bretonnes - MySQL + application JavaFX
+# Lancer : docker compose up -d db && docker compose run --rm app
+# Interface : voir README.md (DISPLAY / VcXsrv ou lancement local)
+
+services:
+  db:
+    container_name: communes-bretonnes-db
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: bdSAE
+      MYSQL_USER: alexis
+      MYSQL_PASSWORD: alexis
+    ports:
+      - "13306:3306"   # 13306 sur l'hôte (évite conflit avec MySQL local et ports réservés Windows)
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./scriptUser.sql:/docker-entrypoint-initdb.d/01-scriptUser.sql
+      - ./02-schema-et-import.sql:/docker-entrypoint-initdb.d/02-schema-et-import.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # App : fenêtre X11 (VcXsrv/XLaunch sur Windows, display natif sur Linux).
+  # DISPLAY est passé par run.ps1 / run.sh au moment du run.
+  app:
+    build:
+      context: ./Javafx
+      dockerfile: Dockerfile
+    environment:
+      DB_URL: jdbc:mysql://db:3306/bdSAE?serverTimezone=UTC
+      DB_USER: alexis
+      DB_PASSWORD: alexis
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  mysql_data:

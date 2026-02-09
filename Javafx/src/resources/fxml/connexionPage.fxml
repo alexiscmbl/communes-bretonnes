@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="1000.0" maxWidth="1500.0" minHeight="1000.0" minWidth="1500.0" prefHeight="1000.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ConnexionControler">
+   <children>
+      <ImageView fitHeight="774.0" fitWidth="1033.0" layoutX="-139.0" layoutY="206.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/tache.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="774.0" fitWidth="1033.0" layoutX="409.0" layoutY="-73.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/tache.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="598.0" layoutX="86.0" layoutY="141.0" stroke="BLACK" strokeType="INSIDE" width="884.0" />
+      <ImageView fitHeight="699.0" fitWidth="869.0" layoutX="93.0" layoutY="148.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/imageConnexion.png" />
+         </image>
+      </ImageView>
+      <Circle fill="WHITE" layoutX="89.0" layoutY="89.0" radius="73.0" stroke="BLACK" strokeType="INSIDE" />
+      <Button fx:id="loginButton" alignment="CENTER" cache="true" contentDisplay="CENTER" layoutX="1063.0" layoutY="579.0" mnemonicParsing="false" onAction="#handleLogin" prefHeight="53.0" prefWidth="322.0" style="-fx-background-color: #00008B; -fx-background-radius: 20; -fx-font-size: 20;" stylesheets="@../css/button.css" text="Se connecter">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="149.0" fitWidth="165.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/logo.png" />
+         </image>
+      </ImageView>
+      <Line endX="271.0" endY="4.8076171875" layoutX="1125.0" layoutY="250.0" startX="-56.0" startY="4.8076171875" strokeWidth="3.0" />
+      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="15.0" layoutX="911.0" layoutY="180.0" prefHeight="61.0" prefWidth="650.0" text="Connexion" textAlignment="CENTER">
+         <font>
+            <Font name="Garuda" size="40.0" />
+         </font>
+      </Label>
+      <Line endX="271.0" endY="4.8076171875" layoutX="1125.0" layoutY="666.0" startX="-56.0" startY="4.8076171875" strokeWidth="3.0" />
+      <TextField fx:id="nomField" layoutX="1063.0" layoutY="352.0" prefHeight="60.0" prefWidth="401.0" stylesheets="@../css/inscription.css" />
+      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="15.0" layoutX="1063.0" layoutY="294.0" prefHeight="27.0" prefWidth="161.0" text="Nom d'utilisateur" textAlignment="CENTER">
+         <font>
+            <Font name="Garuda" size="20.0" />
+         </font>
+      </Label>
+      <PasswordField fx:id="mdpField" layoutX="1063.0" layoutY="470.0" prefHeight="60.0" prefWidth="401.0" stylesheets="@../css/inscription.css" />
+      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="15.0" layoutX="1063.0" layoutY="420.0" prefHeight="27.0" prefWidth="161.0" text="Mot de passe" textAlignment="CENTER">
+         <font>
+            <Font name="Garuda" size="20.0" />
+         </font>
+      </Label>
+      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="15.0" layoutX="1008.0" layoutY="689.0" prefHeight="39.0" prefWidth="286.0" text="Vous n’avez pas encore de compte ?" textAlignment="CENTER">
+         <font>
+            <Font name="Garuda" size="17.0" />
+         </font>
+      </Label>
+      <Hyperlink fx:id="registerButton" layoutX="1301.0" layoutY="695.0" onAction="#handleRegisterButton" text="Inscrivez-vous">
+         <font>
+            <Font size="16.0" />
+         </font></Hyperlink>
+      <Label layoutX="203.0" layoutY="30.0" text="Communes Bretonnes">
+         <font>
+            <Font name="Garuda Bold" size="50.0" />
+         </font>
+      </Label>
+      <Label layoutX="734.0" layoutY="749.0" text="Phare de Mean Ruz, Côtes-d'Armor" />
+   </children>
+</AnchorPane>

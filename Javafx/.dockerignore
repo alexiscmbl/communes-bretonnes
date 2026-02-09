@@ -1,0 +1,12 @@
+# Ne pas copier les binaires / builds locaux
+build/
+.vscode/
+*.class
+
+# Fichiers inutiles pour la construction
+.git
+.gitignore
+*.md
+
+# Les .so et jars JavaFX locaux ne sont pas utilisés (on utilise openjfx du conteneur)
+lib/javafx/

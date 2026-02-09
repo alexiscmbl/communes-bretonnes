@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="1000.0" maxWidth="1500.0" minHeight="1000.0" minWidth="1500.0" prefHeight="1000.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.InscriptionControler">
+   <children>
+      <ImageView fitHeight="842.0" fitWidth="867.0" layoutX="374.0" layoutY="-104.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/tache.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="842.0" fitWidth="867.0" layoutX="-153.0" layoutY="217.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/tache.png" />
+         </image>
+      </ImageView>
+      <Rectangle arcHeight="5.0" arcWidth="5.0" height="579.0" layoutX="92.0" layoutY="126.0" stroke="BLACK" strokeType="INSIDE" width="855.0" />
+      <ImageView fitHeight="610.0" fitWidth="844.0" layoutX="99.0" layoutY="131.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/imageConnexion.png" />
+         </image>
+      </ImageView>
+      <Circle fill="WHITE" layoutX="89.0" layoutY="89.0" radius="73.0" stroke="BLACK" strokeType="INSIDE" />
+      <Button fx:id="registerButton" alignment="CENTER" cache="true" contentDisplay="CENTER" layoutX="1025.0" layoutY="607.0" mnemonicParsing="false" onAction="#handleRegister" prefHeight="44.0" prefWidth="322.0" style="-fx-background-color: #00008B; -fx-background-radius: 20; -fx-font-size: 20;" stylesheets="@../css/button.css" text="S'inscrire">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="149.0" fitWidth="165.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/logo.png" />
+         </image>
+      </ImageView>
+      <Line endX="271.0" endY="4.8076171875" layoutX="1088.0" layoutY="267.0" startX="-56.0" startY="4.8076171875" strokeWidth="3.0" />
+      <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="15.0" layoutX="871.0" layoutY="152.0" prefHeight="61.0" prefWidth="650.0" text="Inscription" textAlignment="CENTER">
+         <font>
+            <Font name="Garuda" size="40.0" />
+         </font>
+      </Label>
+      <Line endX="271.0" endY="4.8076171875" layoutX="1088.0" layoutY="693.0" startX="-56.0" startY="4.8076171875" strokeWidth="3.0" />
+      <TextField fx:id="nomField" layoutX="1036.0" layoutY="317.0" prefHeight="28.0" prefWidth="277.0" promptText="Nom" stylesheets="@../css/inscription.css" />
+      <PasswordField fx:id="mdpField1" layoutX="1055.0" layoutY="410.0" prefHeight="40.0" prefWidth="270.0" promptText="Mot de passe" style="-fx-font-size: 17;" />
+      <PasswordField fx:id="mdpField2" layoutX="1055.0" layoutY="506.0" prefHeight="40.0" prefWidth="258.0" promptText="Confirmez votre mot de passe" style="-fx-font-size: 17;" />
+      <Button fx:id="loginButton" alignment="CENTER" cache="true" contentDisplay="CENTER" layoutX="1088.0" layoutY="716.0" mnemonicParsing="false" onAction="#handleLoginButton" prefHeight="44.0" prefWidth="205.0" style="-fx-background-color: CA6D6D; -fx-background-radius: 20; -fx-font-size: 20;" stylesheets="@../css/button.css" text="Retour">
+         <font>
+            <Font size="22.0" />
+         </font>
+      </Button>
+      <Label layoutX="719.0" layoutY="708.0" text="Phare de Mean Ruz, Côtes-d'Armor" />
+   </children>
+</AnchorPane>

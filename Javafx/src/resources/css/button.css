@@ -1,0 +1,20 @@
+.button {
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-background-color: #4CAF50; /* Couleur de fond par défaut */
+    -fx-text-fill: rgb(255, 255, 255); /* Couleur du texte */
+    -fx-padding: 10 20; /* Padding pour agrandir le bouton */
+    -fx-transition: all 0.3s ease; /* Transition pour tous les changements */
+}
+
+.button:hover {
+    -fx-background-color: rgb(255, 0, 0); /* Couleur de fond lors du survol */
+    -fx-cursor: hand; /* Changer le curseur pour indiquer un clic possible */
+    -fx-effect: dropshadow(three-pass-box, rgba(86, 138, 197, 0.3), 10, 0, 0, 0); /* Ombre portée */
+}
+
+.button:pressed {
+    -fx-background-color: #388E3C; /* Couleur de fond lors du clic */
+    -fx-scale-x: 0.95; /* Réduit la largeur du bouton */
+    -fx-scale-y: 0.95; /* Réduit la hauteur du bouton */
+}

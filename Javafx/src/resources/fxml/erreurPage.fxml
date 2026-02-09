@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="100.0" prefWidth="455.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.ErreurControler">
+   <children>
+      <Button fx:id="okButton" layoutX="190.0" layoutY="50.0" mnemonicParsing="false" onAction="#handleOkButton" prefHeight="34.0" prefWidth="84.0" style="-fx-background-color: CA6D6D CA6D6D;" stylesheets="@../css/button.css" text="OK">
+         <font>
+            <Font size="19.0" />
+         </font>
+      </Button>
+      <Label fx:id="message" alignment="CENTER" layoutX="20.0" layoutY="7.0" prefHeight="35.0" prefWidth="427.0" text="erreur">
+         <font>
+            <Font name="Garuda" size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
